@@ -1,0 +1,23 @@
+body {
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+  background-color: #f0f8ff;
+}
+canvas {
+  margin: 20px auto;
+  display: block;
+}
+button {
+  padding: 10px 20px;
+  font-size: 18px;
+  background-color: #ff5722;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+}
+#result {
+  margin-top: 20px;
+  font-size: 20px;
+  color: #333;
+}
